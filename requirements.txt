@@ -1,0 +1,6 @@
+streamlit==1.36.0
+chromadb==0.4.24
+sentence-transformers==2.7.0
+pypdf==4.2.0
+ollama
+numpy==1.26.4

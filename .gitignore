@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境（千万别传，几个G且每台机器不一样）
+rag_env/
+venv/
+env/
+
+# 项目运行时生成的（本地重建即可，不用传）
+storage/
+chroma_db/
+__pycache__/
+
+# HuggingFace 缓存（几百M~几个G，本地有就行）
+# 如果你缓存不在项目目录里可不用管，但 data 里万一有也防一手
+data/*.pdf  # PDF 你自己留一份，但远程通常不传（版权/体积）
+data/*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
