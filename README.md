@@ -85,20 +85,6 @@ streamlit run app.py
 
 首次提问会稍慢（需加载模型），后续提问速度正常。
 
-## 📁 项目结构
-LocalSmartReader/
-├── app.py # 主程序（Streamlit Web 应用）
-├── evaluate.py # 评估脚本
-├── optimize_prompt.py # Prompt 优化脚本
-├── requirements.txt # Python 依赖清单
-├── .gitignore # Git 忽略规则
-├── README.md # 本文件
-└── data/ # 存放你的 PDF 文献和 Excel 文件（不纳入版本控制）
-├── your_paper.pdf # ← 放你自己的 PDF 文献
-├── your_data.xlsx # ← 可放 Excel 配套文件
-└── bad_cases.jsonl # ← 自动生成，记录不满意回答
-
-> **注意**：`data/` 文件夹中的 PDF 和 XLSX 文件已被 `.gitignore` 排除，不会上传到 GitHub。你只需在本地保留它们即可。
 
 ## 📖 使用指南
 
