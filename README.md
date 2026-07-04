@@ -71,7 +71,6 @@ $env:BGE_PATH="C:\Users\你的用户名.cache\huggingface\hub\models--BAAI--bge-
 - PDF 文件名不限，支持中文
 
 ### 运行
-bash
 streamlit run app.py
 
 浏览器会自动打开 `http://localhost:8501`，直接在聊天框中提问即可！
@@ -79,7 +78,7 @@ streamlit run app.py
 ### ⚠️ 显卡显存不足？
 
 如果运行时提示 CUDA / 显存相关错误，可以强制使用 CPU 运行：
-cmd
+
 set OLLAMA_GPU_LAYERS=0
 streamlit run app.py
 
@@ -112,9 +111,6 @@ pypdf==4.2.0
 ollama
 numpy==1.26.4
 
-## 📝 License
-
-MIT License
 
 ## 🙏 致谢
 
